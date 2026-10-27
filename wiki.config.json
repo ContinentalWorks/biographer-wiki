@@ -9,7 +9,7 @@
   "noindex": true,
   "gate": {
     "type": "freedom-account",
-    "mode": "act"
+    "openPaths": "^/(skills/|generators/)"
   },
   "description": "A reference wiki on collecting a person's life story with AI agents: transcripts, characters, moments, a growing timeline, and the forms a biography projects into.",
   "intake_mode": "authored-canon",
