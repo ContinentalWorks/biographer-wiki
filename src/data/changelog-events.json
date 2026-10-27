@@ -1,6 +1,16 @@
 {
   "changeEvents": [
     {
+      "id": "reference/graphic-style@6b27e8d6b6cc1e02560828e75e9ce8b5af79c885",
+      "type": "updated",
+      "date": "2026-10-02T08:17:23-05:00",
+      "docKey": "reference/graphic-style",
+      "routePath": "/reference/graphic-style",
+      "section": "reference",
+      "title": "Graphic Style",
+      "description": "Visual conventions for illustrations and diagrams on this wiki. The default is comic-strip article summaries in the Supersuit Up family style."
+    },
+    {
       "id": "concepts/retroactive-hyperdocumentation@88bb25216821358047572aa27e4c4155f52565e4",
       "type": "new",
       "date": "2026-09-28T15:57:29-05:00",
@@ -172,6 +182,18 @@
     }
   ],
   "pageDates": {
+    "reference/graphic-style": {
+      "updated": "2026-10-02T08:17:23-05:00",
+      "created": "2026-08-07T08:42:10-05:00"
+    },
+    "reference/index": {
+      "updated": "2026-10-02T08:17:23-05:00",
+      "created": "2026-08-07T08:42:10-05:00"
+    },
+    "reference/tools/index": {
+      "updated": "2026-10-02T08:17:23-05:00",
+      "created": "2026-08-07T08:42:10-05:00"
+    },
     "concepts/retroactive-hyperdocumentation": {
       "updated": "2026-09-28T15:57:29-05:00",
       "created": "2026-09-28T15:57:29-05:00"
@@ -227,18 +249,6 @@
     "principles/index": {
       "updated": "2026-08-07T08:45:34-05:00",
       "created": "2026-08-07T08:45:34-05:00"
-    },
-    "reference/graphic-style": {
-      "updated": "2026-08-07T08:42:10-05:00",
-      "created": "2026-08-07T08:42:10-05:00"
-    },
-    "reference/index": {
-      "updated": "2026-08-07T08:42:10-05:00",
-      "created": "2026-08-07T08:42:10-05:00"
-    },
-    "reference/tools/index": {
-      "updated": "2026-08-07T08:42:10-05:00",
-      "created": "2026-08-07T08:42:10-05:00"
     },
     "reference/voice-rules": {
       "updated": "2026-08-07T08:42:10-05:00",

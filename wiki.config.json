@@ -7,6 +7,10 @@
   "projectName": "biographer-wiki",
   "copyright": "biographer.wiki",
   "noindex": true,
+  "gate": {
+    "type": "freedom-account",
+    "mode": "act"
+  },
   "description": "A reference wiki on collecting a person's life story with AI agents: transcripts, characters, moments, a growing timeline, and the forms a biography projects into.",
   "intake_mode": "authored-canon",
   "hero_register": {

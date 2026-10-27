@@ -1,6 +1,15 @@
-// Vercel Routing Middleware for an OPEN wiki: the family bot-block and the one-page share
-// layer, from the preset. A gated wiki: createMiddleware({ gate: createPasswordGate() }).
-export { default } from '@supersuit/docusaurus-preset-wiki/middleware';
+// POSTURE (2026-10-27, Gary): Continental Works' wiki, PUBLIC TO READ. The Supersuit account
+// (Freedom-account gate, sign-in at freedom.continentalworks.ai) is asked for only to ACT:
+// minting a share or forward superlink from an article (preset 1.22.0 act mode). It needs
+// WIKI_PASS_SECRET and WIKI_GATE_SECRET on the Vercel project, the same values as wiki.supersuit.co's.
+//
+// Vercel Routing Middleware from the preset: the family bot-block, the one-page share layer,
+// then the account gate.
+import { createMiddleware, createFreedomAccountGate } from '@supersuit/docusaurus-preset-wiki/middleware';
+
+const gate = createFreedomAccountGate({ mode: 'act' });
+
+export default createMiddleware({ gate });
 
 // Vercel reads `config` STATICALLY from this file, so it cannot come from the package: a
 // re-export is invisible to it and the middleware runs on every path, which on a gated wiki
